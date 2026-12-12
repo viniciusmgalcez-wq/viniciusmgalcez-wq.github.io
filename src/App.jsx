@@ -9,12 +9,14 @@ import Projetos from "./components/Projetos.jsx";
 import Certs from "./components/Certs.jsx";
 import Stack from "./components/Stack.jsx";
 import { Contato, Footer, BackToTop, CursorGlow } from "./components/Footer.jsx";
+import SpaceBackground from "./components/SpaceBackground.jsx";
 
 export default function App() {
   return (
     <>
       <ProgressBar />
       <CursorGlow />
+      <SpaceBackground />
       <Nav />
       <Hero />
       <Marquee />

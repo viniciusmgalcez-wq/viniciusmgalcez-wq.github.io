@@ -17,11 +17,22 @@
 html { scroll-behavior: smooth; }
 
 body {
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse 80% 50% at 70% -10%, rgba(14, 165, 233, 0.10), transparent),
+    radial-gradient(ellipse 60% 45% at 15% 40%, rgba(45, 212, 191, 0.06), transparent),
+    radial-gradient(ellipse 70% 50% at 80% 85%, rgba(99, 102, 241, 0.07), transparent),
+    #05080d;
+  background-attachment: fixed;
   color: var(--text);
   font-family: var(--sans);
   line-height: 1.6;
   overflow-x: hidden;
+}
+
+/* ===== space background ===== */
+.space-bg {
+  position: fixed; inset: 0; z-index: -1;
+  pointer-events: none;
 }
 
 .container { max-width: 1000px; margin: 0 auto; padding: 0 24px; }

@@ -182,7 +182,6 @@ export default function Hero() {
               <img src="/img/profile.png" alt="Foto de Vinicius Sales Galcez" width="240" height="240" />
             </div>
             <span className="photo-ring" aria-hidden="true"></span>
-            <span className="photo-badge">&lt;/&gt; open to work</span>
           </motion.div>
         </div>
 

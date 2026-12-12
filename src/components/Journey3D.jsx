@@ -3,6 +3,7 @@ import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { Stars } from "@react-three/drei";
 import * as THREE from "three";
 import { useScroll, useMotionValueEvent } from "framer-motion";
+import FpsCap from "./FpsCap.jsx";
 
 const ACCENT = "#2dd4bf";
 const GOLD = "#f4bf4f";
@@ -176,8 +177,10 @@ export default function Journey3D() {
         <Canvas
           camera={{ position: [0, 0, 9.5], fov: 50 }}
           dpr={[1, 1.5]}
+          frameloop="demand"
           gl={{ antialias: true, alpha: false, powerPreference: "high-performance" }}
         >
+          <FpsCap />
           <color attach="background" args={["#0b0f14"]} />
           <ambientLight intensity={0.5} />
           <Stars radius={50} depth={30} count={900} factor={2.5} saturation={0} fade speed={0.3} />

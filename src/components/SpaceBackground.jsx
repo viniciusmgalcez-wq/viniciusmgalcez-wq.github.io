@@ -52,7 +52,13 @@ export default function SpaceBackground() {
       nextMeteor = performance.now() + 1800;
     };
 
+    const FRAME = 1000 / 60;
+    let last = 0;
+
     const draw = (t) => {
+      raf = requestAnimationFrame(draw);
+      if (t - last < FRAME - 1) return;
+      last = t;
       ctx.clearRect(0, 0, w, h);
 
       for (const s of stars) {
@@ -117,13 +123,11 @@ export default function SpaceBackground() {
         m.life -= 0.008;
         if (m.life <= 0 || m.y > h + 40 || m.x < -240 || m.x > w + 240) meteors.splice(i, 1);
       }
-
-      raf = requestAnimationFrame(draw);
     };
 
     build();
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      draw(0);
+      draw(FRAME);
       cancelAnimationFrame(raf);
     } else {
       raf = requestAnimationFrame(draw);

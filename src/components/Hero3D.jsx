@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { Stars } from "@react-three/drei";
+import FpsCap from "./FpsCap.jsx";
 
 const ACCENT = "#2dd4bf";
 
@@ -30,8 +31,10 @@ export default function Hero3D() {
       <Canvas
         camera={{ position: [0, 0, 6], fov: 55 }}
         dpr={[1, 1.5]}
+        frameloop="demand"
         gl={{ antialias: true, alpha: true, powerPreference: "low-power" }}
       >
+        <FpsCap />
         <ambientLight intensity={0.4} />
         <Stars radius={40} depth={30} count={700} factor={2.5} saturation={0} fade speed={0.4} />
         <Globe />

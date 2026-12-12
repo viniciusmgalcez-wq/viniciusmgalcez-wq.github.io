@@ -444,8 +444,10 @@ body.cursor-active .cursor-glow { opacity: 1; }
   font-family: var(--mono); font-size: 0.82rem;
   padding: 7px 14px; border: 1px solid var(--border); border-radius: 6px;
   background: var(--panel); transition: border-color 0.2s, transform 0.2s, color 0.2s;
+  display: inline-flex; align-items: center; gap: 7px;
 }
 .chips li:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+.chips li .chip-icon { flex-shrink: 0; opacity: 0.85; }
 
 /* ===== contato ===== */
 .section-contact { text-align: center; }

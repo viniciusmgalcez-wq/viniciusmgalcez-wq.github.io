@@ -105,17 +105,12 @@ export default function Hero() {
     };
   }, [reduceMotion]);
 
-  /* parallax das orbs + fade do hero */
+  /* parallax do conteúdo do hero */
   useEffect(() => {
     if (reduceMotion) return;
-    const hero = document.getElementById("hero");
     const onScroll = () => {
       const y = window.scrollY;
       if (y > window.innerHeight * 1.2) return;
-      if (hero) {
-        hero.style.setProperty("--par-a", `${y * 0.18}px`);
-        hero.style.setProperty("--par-b", `${y * -0.12}px`);
-      }
       if (innerRef.current) {
         innerRef.current.style.transform = `translateY(${y * 0.16}px)`;
         innerRef.current.style.opacity = String(Math.max(0, 1 - y / (window.innerHeight * 0.85)));
@@ -129,8 +124,6 @@ export default function Hero() {
     <header className="hero" id="hero">
       <Hero3D />
       <div className="hero-grid" aria-hidden="true"></div>
-      <div className="orb orb-a" aria-hidden="true"></div>
-      <div className="orb orb-b" aria-hidden="true"></div>
       <div className="hero-glow" aria-hidden="true"></div>
 
       <div className="hero-inner container" ref={innerRef}>

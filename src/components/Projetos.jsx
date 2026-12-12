@@ -67,6 +67,42 @@ const OTHERS = [
     desc: "Automação e observabilidade com Zabbix: gestão de agentes e triggers, dashboards Grafana, geomap NOC e relatórios de indisponibilidade.",
     stack: ["Zabbix", "Grafana", "Automação", "Shell"],
   },
+  {
+    title: "Portal Digital Twin",
+    tag: "privado",
+    desc: "Portal 3D de monitoramento de ativos industriais (São Carlos + Bragança Paulista) baseado em Digital Twin (ISO 23247, ISA-95), com app Expo para leitura de QR das máquinas e cenas 3D do setor.",
+    stack: ["JavaScript", "3D/WebGL", "Expo", "FastAPI", "WebSocket"],
+  },
+  {
+    title: "Sistema de Indicadores",
+    tag: "privado",
+    desc: "App interno de indicadores da Capricórnio: lançamento guiado de KPIs, farol automático e planos de ação — substituindo o processo antigo por uma experiência direta.",
+    stack: ["Vite + Tailwind 4", "FastAPI", "Docker", "Railway"],
+  },
+  {
+    title: "Portal Teares Cloud",
+    tag: "privado",
+    desc: "Portal único de chão de fábrica (SCL + BGP) na nuvem: Railway + Neon Postgres + SSO Entra ID, coletores nas plantas com saída apenas HTTPS e serviços dedicados (API, MCP, ingest, worker).",
+    stack: [".NET", "PostgreSQL/Neon", "Railway", "SSO Entra ID", "MCP"],
+  },
+  {
+    title: "Cisco Business Dashboard MCP",
+    tag: "privado",
+    desc: "Servidor MCP que expõe o Cisco Business Dashboard para agentes de IA: inventário, redes, dispositivos (AP/Switch/Router), hosts e eventos via API v2 do CBD.",
+    stack: ["TypeScript", "MCP", "Cisco API v2"],
+  },
+  {
+    title: "Gateway CE6364",
+    tag: "privado",
+    desc: "Gateway industrial em serviço systemd: coleta dados de CLP via EtherNet/IP (pycomm3), expõe API FastAPI e publica telemetria em MQTT para os painéis.",
+    stack: ["Python", "pycomm3", "MQTT", "FastAPI", "systemd"],
+  },
+  {
+    title: "capri-skills",
+    tag: "privado",
+    desc: "Skills e agentes pessoais para Claude Code: plugins por domínio — sistemas Capricórnio (FortiGate, Zabbix, Gestiona), orquestração de agentes, devtools, frontend, backend e pipeline 3D.",
+    stack: ["JavaScript", "Claude Code", "Agent Skills", "Automação"],
+  },
 ];
 
 export default function Projetos() {

@@ -11,7 +11,7 @@ const PHRASES = [
 const STATS = [
   { count: 3, suffix: "", label: "anos em TI" },
   { count: 10, suffix: "+", label: "certificações" },
-  { count: 8, suffix: "", label: "repositórios no GitHub" },
+  { count: 13, suffix: "", label: "repositórios no GitHub" },
 ];
 
 function useTyping(reduceMotion) {

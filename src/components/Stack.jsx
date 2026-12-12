@@ -2,10 +2,10 @@ import Reveal from "./Reveal.jsx";
 import { SectionTitle } from "./Sobre.jsx";
 
 const GROUPS = [
-  { title: "$ linguagens & backend", chips: ["Python", "FastAPI", "SQLAlchemy", "Prisma", "Pydantic", "pytest"] },
-  { title: "$ frontend & dados", chips: ["React", "Next.js", "TypeScript", "Vite", "Tailwind CSS", "PostgreSQL"] },
-  { title: "$ IA & automação", chips: ["LLM / OpenRouter", "Ollama", "Structured Outputs", "Agent SDK", "Telegram Bot API", "Webhooks"] },
-  { title: "$ redes & infra", chips: ["Docker", "Zabbix", "Grafana", "Cisco", "Aruba", "FortiGate", "MQTT", "Modbus", "AWS"] },
+  { title: "$ linguagens & backend", chips: ["Python", "FastAPI", ".NET", "SQLAlchemy", "Prisma", "Pydantic", "pytest"] },
+  { title: "$ frontend & dados", chips: ["React", "Next.js", "TypeScript", "Vite", "Tailwind CSS", "PostgreSQL", "3D/WebGL"] },
+  { title: "$ IA & automação", chips: ["LLM / OpenRouter", "Ollama", "MCP", "Agent Skills", "Structured Outputs", "Telegram Bot API"] },
+  { title: "$ redes & infra", chips: ["Docker", "Zabbix", "Grafana", "Cisco", "Aruba", "FortiGate", "MQTT", "Modbus", "EtherNet/IP", "Railway", "AWS"] },
 ];
 
 export default function Stack() {

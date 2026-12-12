@@ -28,6 +28,19 @@ const PROJECTS = [
     ),
     stack: ["FastAPI", "PostgreSQL", "SQLAlchemy 2", "React", "TypeScript", "Tailwind", "Nemotron LLM"],
   },
+  {
+    title: "runbook-generator",
+    repo: "https://github.com/viniciusmgalcez-wq/runbook-generator",
+    desc: (
+      <>
+        Gera runbooks operacionais em português a partir dos arquivos reais da infra:
+        envia Compose, Nginx, deploy e firewall, extrai o inventário e o LLM (OpenRouter,
+        modelo gratuito) devolve <strong>Markdown com diagramas Mermaid</strong> —
+        exportável em .md ou ZIP.
+      </>
+    ),
+    stack: ["Python", "FastAPI", "React", "OpenRouter", "Mermaid"],
+  },
 ];
 
 const OTHERS = [
@@ -102,12 +115,6 @@ const OTHERS = [
     tag: "privado",
     desc: "Skills e agentes pessoais para Claude Code: plugins por domínio — sistemas Capricórnio (FortiGate, Zabbix, Gestiona), orquestração de agentes, devtools, frontend, backend e pipeline 3D.",
     stack: ["JavaScript", "Claude Code", "Agent Skills", "Automação"],
-  },
-  {
-    title: "Runbook Generator",
-    tag: "privado",
-    desc: "Gera runbooks operacionais em português a partir dos arquivos reais da infra: envia Compose, Nginx, deploy e firewall, extrai o inventário e o LLM (OpenRouter, modelo gratuito) devolve Markdown com diagramas Mermaid — exportável em .md ou ZIP.",
-    stack: ["Python", "FastAPI", "React", "OpenRouter", "Mermaid"],
   },
 ];
 

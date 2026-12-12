@@ -1,4 +1,4 @@
-/* ===== Portfolio — Vinicius Sales Galcez ===== */
+/* ===== Portfolio — Vinicius Sales Galcez (React + framer-motion) ===== */
 :root {
   --bg: #0b0f14;
   --bg-2: #0f1620;
@@ -45,7 +45,6 @@ body {
   position: fixed; top: 0; left: 0; width: 340px; height: 340px;
   border-radius: 50%; pointer-events: none; z-index: 1;
   background: radial-gradient(circle, rgba(45, 212, 191, 0.07), transparent 65%);
-  transform: translate(-50%, -50%);
   transition: opacity 0.4s;
   opacity: 0;
 }
@@ -114,12 +113,16 @@ body.cursor-active .cursor-glow { opacity: 1; }
 .orb-a {
   width: 380px; height: 380px;
   background: radial-gradient(circle, rgba(45, 212, 191, 0.22), transparent 70%);
-  top: 12%; left: 8%; animation: float-a 14s ease-in-out infinite;
+  top: 12%; left: 8%;
+  animation: float-a 14s ease-in-out infinite;
+  margin-top: var(--par-a, 0px);
 }
 .orb-b {
   width: 300px; height: 300px;
   background: radial-gradient(circle, rgba(14, 165, 233, 0.18), transparent 70%);
-  bottom: 10%; right: 6%; animation: float-b 18s ease-in-out infinite;
+  bottom: 10%; right: 6%;
+  animation: float-b 18s ease-in-out infinite;
+  margin-bottom: calc(var(--par-b, 0px) * -1);
 }
 @keyframes float-a {
   0%, 100% { transform: translate(0, 0); }
@@ -238,10 +241,7 @@ body.cursor-active .cursor-glow { opacity: 1; }
 .section-num { color: var(--accent); font-size: 1rem; }
 .section-title::after {
   content: ""; flex: 1; height: 1px; background: var(--border);
-  transform: scaleX(0); transform-origin: left;
-  transition: transform 0.9s ease 0.2s;
 }
-.section-title.visible::after { transform: scaleX(1); }
 
 /* ===== sobre ===== */
 .sobre-grid {
@@ -432,28 +432,13 @@ body.cursor-active .cursor-glow { opacity: 1; }
   100% { transform: translateY(0); opacity: 0; }
 }
 
-/* ===== reveal on scroll ===== */
-.reveal, .reveal-left, .reveal-right {
-  opacity: 0;
-  transition: opacity 0.7s ease, transform 0.7s ease;
-  will-change: opacity, transform;
-}
-.reveal { transform: translateY(28px); }
-.reveal-left  { transform: translateX(-40px); }
-.reveal-right { transform: translateX(40px); }
-.reveal[data-delay="1"], .reveal-left[data-delay="1"], .reveal-right[data-delay="1"] { transition-delay: 0.12s; }
-.reveal[data-delay="2"], .reveal-left[data-delay="2"], .reveal-right[data-delay="2"] { transition-delay: 0.24s; }
-.reveal[data-delay="3"], .reveal-left[data-delay="3"], .reveal-right[data-delay="3"] { transition-delay: 0.36s; }
-.reveal[data-delay="4"], .reveal-left[data-delay="4"], .reveal-right[data-delay="4"] { transition-delay: 0.48s; }
-.reveal.visible, .reveal-left.visible, .reveal-right.visible {
-  opacity: 1; transform: translate(0, 0);
-}
-
+/* ===== reduced motion ===== */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal, .reveal-left, .reveal-right { opacity: 1; transform: none; transition: none; }
   .hero-grid, .orb, .cursor, .photo-ring, .photo-badge, .t-dot,
   .marquee-track, .scroll-hint span { animation: none; }
+  .orb-a { margin-top: 0; }
+  .orb-b { margin-bottom: 0; }
   .cursor-glow { display: none; }
 }
 

@@ -1,0 +1,32 @@
+import ProgressBar from "./components/ProgressBar.jsx";
+import Nav from "./components/Nav.jsx";
+import Hero from "./components/Hero.jsx";
+import Marquee from "./components/Marquee.jsx";
+import { Sobre } from "./components/Sobre.jsx";
+import Trajetoria from "./components/Trajetoria.jsx";
+import Projetos from "./components/Projetos.jsx";
+import Certs from "./components/Certs.jsx";
+import Stack from "./components/Stack.jsx";
+import { Contato, Footer, BackToTop, CursorGlow } from "./components/Footer.jsx";
+
+export default function App() {
+  return (
+    <>
+      <ProgressBar />
+      <CursorGlow />
+      <Nav />
+      <Hero />
+      <Marquee />
+      <main>
+        <Sobre />
+        <Trajetoria />
+        <Projetos />
+        <Certs />
+        <Stack />
+        <Contato />
+      </main>
+      <Footer />
+      <BackToTop />
+    </>
+  );
+}

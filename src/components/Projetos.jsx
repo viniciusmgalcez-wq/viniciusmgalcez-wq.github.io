@@ -46,8 +46,8 @@ const OTHERS = [
   {
     title: "Portal Teares",
     tag: "privado",
-    desc: "Portal de chão de fábrica: monitoramento de teares em tempo real via MQTT Bridge, integração com ERP e dashboards de eficiência e mapas de produção.",
-    stack: ["Python", "MQTT", "Integração ERP", "Dashboards"],
+    desc: "Portal de monitoramento e acompanhamento do chão de fábrica em produção nas plantas de Bragança e São Carlos: coleta em tempo real dos teares (coletor Picanol via MQTT), dashboards e cockpit de eficiência, mapas de teares e relatórios operacionais. Integra FACT, ERP Systêxtil, SQL Server e Active Directory — mesma base de código para as duas plantas, com .NET/Kestrel como Windows Service atrás de Apache + TLS.",
+    stack: [".NET 10", "React/Vite", "SQL Server", "MQTT", "Integração ERP/FACT", "Active Directory"],
   },
   {
     title: "Mahlo Analytics",

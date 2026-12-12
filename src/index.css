@@ -298,6 +298,20 @@ body.cursor-active .cursor-glow { opacity: 1; }
 .t-role { font-size: 1.1rem; margin-bottom: 2px; }
 .t-org { font-family: var(--mono); font-size: 0.82rem; color: var(--muted); margin-bottom: 8px; }
 .t-desc { color: var(--muted); font-size: 0.92rem; max-width: 560px; }
+.t-highlight {
+  margin-top: 16px; max-width: 560px;
+  background: var(--panel); border: 1px solid var(--accent); border-radius: 10px;
+  padding: 18px 20px; position: relative; overflow: hidden;
+  box-shadow: 0 8px 28px rgba(45, 212, 191, 0.08);
+}
+.t-highlight-badge {
+  display: inline-block;
+  font-family: var(--mono); font-size: 0.7rem; color: #04211d;
+  background: var(--accent); padding: 3px 10px; border-radius: 4px;
+  margin-bottom: 10px;
+}
+.t-highlight-title { font-size: 0.98rem; margin-bottom: 6px; }
+.t-highlight-text { color: var(--muted); font-size: 0.9rem; }
 
 .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 720px; margin: 0 auto; }
 .edu-card {

@@ -10,6 +10,11 @@ const TIMELINE = [
     org: "Capricórnio Têxtil · Bragança Paulista, SP",
     desc: "Infraestrutura e redes: LAN/WAN, firewalls e monitoramento de produção com Zabbix. Automação com Python e IA aplicada a operações.",
     dir: "right",
+    highlight: {
+      badge: "★ destaque — projeto Orion · Ockham AI",
+      title: "Capitão técnico — sistema interno de indicadores",
+      text: "Liderei o desenvolvimento de um sistema interno de indicadores para viabilizar custos e tempo dos usuários. O sistema antigo era difícil de utilizar: os lançamentos consumiam muito tempo das equipes e exigiam um curso de integração para alguém conseguir lançar indicadores. No Orion, o lançamento ficou direto e guiado — menos tempo de tarefa, menos custo operacional.",
+    },
   },
   {
     date: "ago. 2024 — jun. 2026",
@@ -66,6 +71,13 @@ export default function Trajetoria() {
               <h3 className="t-role">{t.role}</h3>
               <p className="t-org">{t.org}</p>
               <p className="t-desc">{t.desc}</p>
+              {t.highlight && (
+                <Reveal as="div" className="t-highlight" delay={0.15}>
+                  <span className="t-highlight-badge">{t.highlight.badge}</span>
+                  <h4 className="t-highlight-title">{t.highlight.title}</h4>
+                  <p className="t-highlight-text">{t.highlight.text}</p>
+                </Reveal>
+              )}
             </Reveal>
           ))}
         </div>

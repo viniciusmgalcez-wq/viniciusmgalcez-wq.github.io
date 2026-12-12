@@ -16,7 +16,7 @@ export default function Certs() {
   return (
     <section className="section" id="certs">
       <div className="container">
-        <SectionTitle num="05">certificações</SectionTitle>
+        <SectionTitle num="06">certificações</SectionTitle>
         <div className="certs-grid">
           {CERTS.map((c, i) => (
             <Reveal key={c.name} className="cert-card" delay={(i % 4) * 0.12}>

@@ -12,7 +12,7 @@ export default function Stack() {
   return (
     <section className="section" id="stack">
       <div className="container">
-        <SectionTitle num="06">stack</SectionTitle>
+        <SectionTitle num="07">stack</SectionTitle>
         <div className="stack-groups">
           {GROUPS.map((g, i) => (
             <Reveal key={g.title} className="stack-group" delay={i * 0.12}>

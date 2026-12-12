@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
+import Hero3D from "./Hero3D.jsx";
 
 const PHRASES = [
   "Vinicius Sales Galcez",
@@ -126,6 +127,7 @@ export default function Hero() {
 
   return (
     <header className="hero" id="hero">
+      <Hero3D />
       <div className="hero-grid" aria-hidden="true"></div>
       <div className="orb orb-a" aria-hidden="true"></div>
       <div className="orb orb-b" aria-hidden="true"></div>

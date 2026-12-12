@@ -1,6 +1,7 @@
 import ProgressBar from "./components/ProgressBar.jsx";
 import Nav from "./components/Nav.jsx";
 import Hero from "./components/Hero.jsx";
+import Journey3D from "./components/Journey3D.jsx";
 import Marquee from "./components/Marquee.jsx";
 import { Sobre } from "./components/Sobre.jsx";
 import Trajetoria from "./components/Trajetoria.jsx";
@@ -17,6 +18,7 @@ export default function App() {
       <Nav />
       <Hero />
       <Marquee />
+      <Journey3D />
       <main>
         <Sobre />
         <Trajetoria />

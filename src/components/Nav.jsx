@@ -2,11 +2,12 @@ import { useEffect, useRef, useState } from "react";
 
 const SECTIONS = [
   ["hero", "01. home"],
-  ["sobre", "02. sobre"],
-  ["trajetoria", "03. trajetória"],
-  ["projetos", "04. projetos"],
-  ["certs", "05. certs"],
-  ["contato", "06. contato"],
+  ["jornada", "02. jornada 3D"],
+  ["sobre", "03. sobre"],
+  ["trajetoria", "04. trajetória"],
+  ["projetos", "05. projetos"],
+  ["certs", "06. certs"],
+  ["contato", "07. contato"],
 ];
 
 export default function Nav() {

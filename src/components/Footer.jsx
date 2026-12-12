@@ -6,7 +6,7 @@ export function Contato() {
   return (
     <section className="section section-contact" id="contato">
       <div className="container center">
-        <SectionTitle num="07">contato</SectionTitle>
+        <SectionTitle num="08">contato</SectionTitle>
         <Reveal as="p" className="contact-lead">
           Aberto a oportunidades em <strong>desenvolvimento de sistemas, automação e IA</strong>.
         </Reveal>

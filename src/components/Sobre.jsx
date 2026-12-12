@@ -12,7 +12,7 @@ export function Sobre() {
   return (
     <section className="section" id="sobre">
       <div className="container">
-        <SectionTitle num="02">sobre</SectionTitle>
+        <SectionTitle num="03">sobre</SectionTitle>
         <div className="sobre-grid">
           <Reveal className="sobre-text" as="div">
             <p>

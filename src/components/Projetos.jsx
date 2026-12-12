@@ -116,7 +116,7 @@ export default function Projetos() {
   return (
     <section className="section" id="projetos">
       <div className="container">
-        <SectionTitle num="04">projetos</SectionTitle>
+        <SectionTitle num="05">projetos</SectionTitle>
         <div className="projects-grid">
           {PROJECTS.map((p, i) => (
             <Reveal key={p.title} as="article" className="project-card" delay={i * 0.12} onMouseMove={spotlight}>

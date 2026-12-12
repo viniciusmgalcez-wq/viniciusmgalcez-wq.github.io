@@ -50,7 +50,7 @@ export default function Trajetoria() {
   return (
     <section className="section" id="trajetoria">
       <div className="container">
-        <SectionTitle num="03">trajetória</SectionTitle>
+        <SectionTitle num="04">trajetória</SectionTitle>
         <div className="timeline" ref={ref}>
           <span className="timeline-line" aria-hidden="true">
             <motion.span

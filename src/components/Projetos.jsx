@@ -30,6 +30,45 @@ const PROJECTS = [
   },
 ];
 
+const OTHERS = [
+  {
+    title: "Vigil365",
+    tag: "privado",
+    desc: "Dashboard self-hosted de segurança Microsoft 365 em tempo real: agrega alertas de Defender XDR, Entra ID Protection, Intune, Exchange e Compliance via Microsoft Graph — sem SaaS de terceiros.",
+    stack: ["TypeScript", "Microsoft Graph", "Defender XDR"],
+  },
+  {
+    title: "Gestiona (Quattrus)",
+    tag: "privado",
+    desc: "Gestão de KPIs e metas em árvore hierárquica, com farol automático (realizado vs. meta), planos de ação FCA e acesso hierárquico por perfil.",
+    stack: ["Next.js 16", "React 19", "Prisma 6", "PostgreSQL", "NextAuth v5"],
+  },
+  {
+    title: "Portal Teares",
+    tag: "privado",
+    desc: "Portal de chão de fábrica: monitoramento de teares em tempo real via MQTT Bridge, integração com ERP e dashboards de eficiência e mapas de produção.",
+    stack: ["Python", "MQTT", "Integração ERP", "Dashboards"],
+  },
+  {
+    title: "Mahlo Analytics",
+    tag: "privado",
+    desc: "Telemetria industrial Indústria 4.0 em tempo real (TCP, WebSocket e Modbus) com histórico, alertas, exportação e assistente de IA integrado via Ollama.",
+    stack: ["Python", "WebSocket", "Modbus TCP", "Ollama", "DDD"],
+  },
+  {
+    title: "Aruba Config Portal",
+    tag: "privado",
+    desc: "Gerenciamento centralizado de Access Points Aruba Instant: CRUD, configuração de rede/rádio/SSID, health check por ping e push de configuração via SSH (Netmiko).",
+    stack: ["Python", "Netmiko/SSH", "Aruba API", "Docker"],
+  },
+  {
+    title: "Zabbix Observability",
+    tag: "privado",
+    desc: "Automação e observabilidade com Zabbix: gestão de agentes e triggers, dashboards Grafana, geomap NOC e relatórios de indisponibilidade.",
+    stack: ["Zabbix", "Grafana", "Automação", "Shell"],
+  },
+];
+
 export default function Projetos() {
   const spotlight = (e) => {
     const card = e.currentTarget;
@@ -61,6 +100,26 @@ export default function Projetos() {
             </Reveal>
           ))}
         </div>
+
+        <Reveal as="h3" className="others-title" delay={0.1}>
+          $ outros projetos
+        </Reveal>
+        <div className="others-grid">
+          {OTHERS.map((p, i) => (
+            <Reveal key={p.title} as="article" className="more-card" delay={(i % 3) * 0.12}>
+              <div className="more-top">
+                <span className="project-folder">&lt;/&gt;</span>
+                <span className="badge-privado">{p.tag}</span>
+              </div>
+              <h3 className="more-title">{p.title}</h3>
+              <p className="more-desc">{p.desc}</p>
+              <ul className="more-stack">
+                {p.stack.map((t) => <li key={t}>{t}</li>)}
+              </ul>
+            </Reveal>
+          ))}
+        </div>
+
         <Reveal as="p" className="projects-more">
           mais em <a href="https://github.com/viniciusmgalcez-wq" target="_blank" rel="noopener">github.com/viniciusmgalcez-wq ↗</a>
         </Reveal>

@@ -360,6 +360,36 @@ body.cursor-active .cursor-glow { opacity: 1; }
 .projects-more a { color: var(--accent); text-decoration: none; }
 .projects-more a:hover { text-decoration: underline; }
 
+/* ===== outros projetos ===== */
+.others-title {
+  font-family: var(--mono); font-size: 1rem; color: var(--accent);
+  margin: 46px 0 20px; font-weight: 500;
+}
+.others-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.more-card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+  padding: 20px 18px; display: flex; flex-direction: column;
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+.more-card:hover {
+  transform: translateY(-5px); border-color: var(--accent);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+.more-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.badge-privado {
+  font-family: var(--mono); font-size: 0.66rem; text-transform: uppercase;
+  letter-spacing: 0.08em; color: #f4bf4f;
+  border: 1px solid rgba(244, 191, 79, 0.4); border-radius: 4px; padding: 2px 8px;
+}
+.more-title { font-family: var(--mono); font-size: 0.98rem; margin-bottom: 8px; }
+.more-desc { color: var(--muted); font-size: 0.85rem; margin-bottom: 16px; flex: 1; }
+.more-stack { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+.more-stack li {
+  font-family: var(--mono); font-size: 0.66rem;
+  padding: 3px 8px; border-radius: 999px;
+  background: var(--accent-dim); color: var(--accent);
+}
+
 /* ===== certificações ===== */
 .certs-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .cert-card {
@@ -445,6 +475,7 @@ body.cursor-active .cursor-glow { opacity: 1; }
 /* ===== responsive ===== */
 @media (max-width: 900px) {
   .certs-grid { grid-template-columns: repeat(2, 1fr); }
+  .others-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 800px) {
   .sobre-grid, .projects-grid, .stack-groups, .edu-grid { grid-template-columns: 1fr; }
@@ -466,4 +497,5 @@ body.cursor-active .cursor-glow { opacity: 1; }
 }
 @media (max-width: 480px) {
   .certs-grid { grid-template-columns: 1fr; }
+  .others-grid { grid-template-columns: 1fr; }
 }
